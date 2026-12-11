@@ -37,7 +37,7 @@
   "dependencies": {
     "@api3/airnode-feed": "workspace:*",
     "@api3/commons": "^2.0.0",
-    "@aws-sdk/client-s3": "^3.1156.0",
+    "@aws-sdk/client-s3": "^3.1179.0",
     "dotenv": "^17.4.2",
     "ethers": "^5.8.0",
     "express": "^5.3.0",
