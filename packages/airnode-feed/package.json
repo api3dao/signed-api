@@ -35,7 +35,7 @@
     "@api3/airnode-validator": "^0.15.0",
     "@api3/commons": "^2.0.0",
     "@api3/ois": "^3.0.0",
-    "axios": "^1.20.0",
+    "axios": "^1.21.1",
     "dotenv": "^17.4.2",
     "ethers": "^5.8.0",
     "express": "^5.3.0",
